@@ -1,0 +1,12 @@
+# .hacktron/config.yaml
+# Repo: PrivaliaTech/injective-core
+# Org: hidekhan
+#
+# Generated to preserve your current covered-branch selection
+# ("release/v1.20.x") as PR scanning moves from the
+# dashboard UI into this file. Commit this to the repository's
+# default branch at .hacktron/config.yaml.
+
+include:
+  branches:
+    - "release/v1.20.x"
